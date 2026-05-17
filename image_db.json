@@ -1,0 +1,149 @@
+{
+    "images (10).jpeg": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (10).jpeg",
+        "tags": [
+            "school",
+            "harmattan",
+            "2025"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    },
+    "images (11).jpeg": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (11).jpeg",
+        "tags": [
+            "beach",
+            "firstdate",
+            "dusk",
+            "2025"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    },
+    "images (12).jpeg": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (12).jpeg",
+        "tags": [
+            "cartoon",
+            "christmas",
+            "sport"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    },
+    "images (6).jpeg": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (6).jpeg",
+        "tags": [
+            "christmas",
+            "horror",
+            "house",
+            "park",
+            "bells",
+            "2024",
+            "trees"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    },
+    "images (13).jpg": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (13).jpg",
+        "tags": [
+            "sister'shouse",
+            "2024"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    },
+    "images (4).jpg": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (4).jpg",
+        "tags": [
+            "school",
+            "ozoro",
+            "2024"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    },
+    "images (5).jpg": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (5).jpg",
+        "tags": [
+            "2023",
+            "new year",
+            "ozoro"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    },
+    "images (7).jpg": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (7).jpg",
+        "tags": [
+            "inlaw'shouse",
+            "2023",
+            "ozoro"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    },
+    "images (8).jpg": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (8).jpg",
+        "tags": [
+            "inlaw'shouse",
+            "2023",
+            "ozoro"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    },
+    "images (9).jpg": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (9).jpg",
+        "tags": [
+            "inlaw'shouse",
+            "2023",
+            "ozoro"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    },
+    "images (3).PNG": {
+        "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (3).PNG",
+        "tags": [
+            "sportsday",
+            "cruise",
+            "car"
+        ],
+        "metadata": {
+            "year": "Unknown",
+            "date": "Unknown",
+            "location": "Unknown"
+        }
+    }
+}

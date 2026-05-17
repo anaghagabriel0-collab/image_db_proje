@@ -1,0 +1,9 @@
+if not words or len(words[-1]) <= 2:
+        suggestions = suggest_tags(image_db, words[-1] if words else "")
+
+        if suggestions:
+            print("Did you mean:")
+        for tag in suggestions:
+            print("-", tag)
+    else:
+        print("Type more specific keywords.")
