@@ -3,6 +3,7 @@ from suggestions import suggest_tags
 from database import load_db
 from search import search_images
 from tagging import add_tags
+from utils import get_tag_frequency
 
 print("\n ******A program that allows users to tag images for easy retrieval******")
 def main():
@@ -48,8 +49,10 @@ def main():
                 print(results)
             else:
                 suggestions = suggest_tags(image_db, query)
+                frequent_tags = get_tag_frequency(image_db)
                 if suggestions:
                     print("Did you mean:")
+                    suggestions.sort(key=lambda tag: frequent_tags.get(tag, 0), reverse=True)
                     for s in suggestions:
                         print("-", s)
 

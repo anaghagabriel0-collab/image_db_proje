@@ -10,7 +10,7 @@ def search_images(image_db, query):
     results = []
     #search_tokens = set(search_string.split)
     for image, data in image_db.items():
-        tags = [normalize_tag(t.lower()) for t in data["tags"]]
+        tags = [normalize_tag(t) for t in data["tags"]]
         score = 0 
         
         for word in words:

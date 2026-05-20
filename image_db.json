@@ -84,9 +84,10 @@
     "images (5).jpg": {
         "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (5).jpg",
         "tags": [
-            "2023",
             "new year",
-            "ozoro"
+            "sister'shouse",
+            "ozoro",
+            "2023"
         ],
         "metadata": {
             "year": "Unknown",
@@ -136,9 +137,10 @@
     "images (3).PNG": {
         "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (3).PNG",
         "tags": [
-            "sportsday",
+            "siphoning",
             "cruise",
-            "car"
+            "car",
+            "sportsday"
         ],
         "metadata": {
             "year": "Unknown",
