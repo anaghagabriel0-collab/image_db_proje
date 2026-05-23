@@ -15,10 +15,10 @@
     "images (11).jpeg": {
         "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (11).jpeg",
         "tags": [
-            "beach",
             "firstdate",
+            "2025",
             "dusk",
-            "2025"
+            "beach"
         ],
         "metadata": {
             "year": "Unknown",
@@ -46,9 +46,8 @@
             "horror",
             "house",
             "park",
-            "bells",
-            "2024",
-            "trees"
+            "trees",
+            "2025"
         ],
         "metadata": {
             "year": "Unknown",
@@ -60,7 +59,8 @@
         "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (13).jpg",
         "tags": [
             "sister'shouse",
-            "2024"
+            "2024",
+            "eatery"
         ],
         "metadata": {
             "year": "Unknown",
@@ -71,9 +71,11 @@
     "images (4).jpg": {
         "path": "c:\\Users\\Chidera\\Desktop\\hello\\test_project\\python\\image_db_project\\images\\images (4).jpg",
         "tags": [
+            "independence",
+            "day",
+            "2024",
             "school",
-            "ozoro",
-            "2024"
+            "ozoro"
         ],
         "metadata": {
             "year": "Unknown",

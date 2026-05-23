@@ -2,7 +2,7 @@ from scanner import scan_images, IMAGE_FOLDER
 from suggestions import suggest_tags
 from database import load_db
 from search import search_images
-from tagging import add_tags
+from tagging import manage_tags
 from utils import get_tag_frequency
 
 print("\n ******A program that allows users to tag images for easy retrieval******")
@@ -28,7 +28,7 @@ def main():
     
     while True:
         print("\n1. Show Images")
-        print("2. Add Tags")
+        print("2. Manage Tags")
         print("3. Search")
         print("4. Exit")
 
@@ -40,7 +40,7 @@ def main():
                 print("-", name)
         
         elif choice == "2":
-            add_tags(image_db)
+            manage_tags(image_db)
         elif choice == "3":
             query=input("search:")
             outcome = search_images(image_db, query)
